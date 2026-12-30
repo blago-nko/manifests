@@ -3,6 +3,10 @@ name: Sync README sections
 on:
   push:
     branches: [main]
+    paths:
+      - 'README.md'
+      - 'docs/**'
+      - 'scripts/sync_readme_sections.py'
   schedule:
     - cron: "0 4 * * *"
   workflow_dispatch:
