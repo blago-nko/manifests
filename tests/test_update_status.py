@@ -38,10 +38,13 @@ def test_status_md_contains_required_sections():
     )
     status_path = Path(__file__).parent.parent / 'docs' / 'STATUS.md'
     content = status_path.read_text(encoding='utf-8')
+    import yaml as _yaml
+    with open(Path(__file__).parent.parent / 'domains-graph.yaml', encoding='utf-8') as _f:
+        _n_domains = len((_yaml.safe_load(_f) or {}).get('domains', []))
     required = [
         '## Текущее состояние',
         '## Состояние манифестов',
-        '## Состояние 14 доменов',
+        f'## Состояние {_n_domains} доменов',
         '## Ключевые метрики',
     ]
     for section in required:
