@@ -41,7 +41,7 @@ def test_status_md_contains_required_sections():
     required = [
         '## Текущее состояние',
         '## Состояние манифестов',
-        '## Состояние 14 доменов',
+        f'## Состояние {_n_domains} доменов',
         '## Ключевые метрики',
     ]
     for section in required:
