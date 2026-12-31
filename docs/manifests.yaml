@@ -4,12 +4,12 @@ manifests:
   short_title: САМ
   title: Системный Архитектурный Манифест
   description: Системный Архитектурный Манифест (78 принципов, 15 доменов)
-  version: 2.15-н
+  version: 2.16-н
   status: active
   approved_date: '2026-07-26'
-  last_revision: '2026-11-09'
+  last_revision: '2026-12-31'
   protocols: 3
-  content_hash: 999c8f0aa1015a11e53a6cb36aa1f64765468c2a900c0608625c86ae4effea49
+  content_hash: 71ab63b4bca68a2e8abb4c86afdd254fe3096d1b1bdcddd892fb037ba60a5ca4
 - id: sumka
   file: СУМКа.md
   short_title: СУМКа
