@@ -1,3 +1,5 @@
+> ⚠️ **РЕПОЗИТОРИЙ ЗАМОРОЖЕН (C0, 31.12.2026).** Canonical source of truth: `blago-nko/ecosystem-validation`. Все правки манифестов, registry, STATUS — только там. Этот репозиторий — read-only history.
+
 # Манифесты архитектуры
 
 ![Sync](https://github.com/blago-nko/manifests/actions/workflows/sync-manifests.yml/badge.svg)
